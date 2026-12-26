@@ -1,16 +1,14 @@
-# Olá! Eu sou Glória Brito 👩‍💻
+### Olá! Eu sou Glória Brito 👩‍💻
 
-### Engenheira de Dados | Inteligência Artificial | Python • SQL • Google Cloud
+#### Engenheira de Dados | Inteligência Artificial | Python • SQL • Google Cloud
 
-Sou profissional de tecnologia com experiência em Engenharia de Dados e desenvolvimento de soluções orientadas a dados, atuando na construção de pipelines, integração de fontes, transformação, validação e organização de dados para disponibilizar informações confiáveis e apoiar decisões de negócio. Ao longo da minha trajetória, trabalhei com tecnologias do ecossistema Google Cloud, bancos de dados relacionais e analíticos, além de práticas de desenvolvimento e qualidade de software.
+Sou profissional de tecnologia com experiência em Engenharia de Dados, atuando no desenvolvimento de pipelines, integração, transformação e validação de dados. Trabalho com Python, SQL, BigQuery e Google Cloud, buscando construir soluções confiáveis, escaláveis e orientadas a dados.
 
-Tenho experiência com Python, SQL, BigQuery e ferramentas de cloud, e interesse especial em arquitetura de dados, modelagem, qualidade e escalabilidade de pipelines. Também venho aprofundando meus conhecimentos na interseção entre dados e Inteligência Artificial, com foco em IA generativa, modelos de linguagem (LLMs), agentes de IA e possibilidades de aplicação dessas tecnologias em processos e produtos. Gosto de explorar como soluções baseadas em dados e IA podem resolver problemas reais, reduzir tarefas repetitivas e transformar informações em resultados úteis.
-
-Minha formação multidisciplinar, que reúne Ciências Biológicas e Tecnologia, contribui para uma visão analítica e investigativa na resolução de problemas. Acredito na combinação entre pensamento crítico, fundamentos técnicos e aprendizado contínuo para desenvolver soluções bem estruturadas, sustentáveis e alinhadas às necessidades de quem as utiliza.
+Tenho interesse em Arquitetura de Dados e Inteligência Artificial, especialmente IA generativa, LLMs e agentes inteligentes. Minha formação multidisciplinar em Ciências Biológicas e Tecnologia fortalece minha visão analítica e investigativa na resolução de problemas.
 
 ---
 
-## 📊 GitHub em números
+#### 📊 GitHub em números
 
 <p align="center">   <img height="165" src="https://github-stats-extended.vercel.app/api?username=GloBrito&show_icons=true&rank_icon=github&hide_border=true&theme=transparent" alt="Estatísticas do GitHub de Glória Brito" />   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=GloBrito&layout=compact&hide_border=true&theme=transparent" alt="Linguagens mais utilizadas" /> </p>
 
@@ -18,7 +16,7 @@ Minha formação multidisciplinar, que reúne Ciências Biológicas e Tecnologia
 
 
 
-## 🧰 Tecnologias e ferramentas
+#### 🧰 Tecnologias e ferramentas
 
 **Linguagens e processamento de dados**
 
@@ -51,7 +49,7 @@ Minha formação multidisciplinar, que reúne Ciências Biológicas e Tecnologia
 
 ---
 
-## 💼 Experiência
+#### 💼 Experiência
 
 - **Engenharia de Dados:** aproximadamente 2 anos de estágio e 11 meses de atuação como Engenheira de Dados Júnior.
 - Atuação com pipelines e processos de dados, transformação e validação, consultas SQL e serviços do Google Cloud.
@@ -66,7 +64,7 @@ Minha formação multidisciplinar, que reúne Ciências Biológicas e Tecnologia
 ---
 
 
-## 🎓 Formação
+#### 🎓 Formação
 
 - **Banco de Dados** — FATEC São José dos Campos (2026)
 - **Análise e Desenvolvimento de Sistemas** - Uniamérica (2024)
@@ -74,13 +72,13 @@ Minha formação multidisciplinar, que reúne Ciências Biológicas e Tecnologia
 
 ---
 
-## 💡 Interesses
+#### 💡 Interesses
 
 Engenharia de Dados · Arquitetura de Dados · Cloud Computing · Modelagem de Dados · Qualidade de Dados · Analytics · Python · SQL
 
 ---
 
-## 📫 Contato
+#### 📫 Contato
 
 [![GitHub](https://img.shields.io/badge/GitHub-GloBrito-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GloBrito)
  
