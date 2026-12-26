@@ -2,7 +2,7 @@
 
 #### Engenheira de Dados | Inteligência Artificial | Python • SQL • Google Cloud
 
-Sou profissional de tecnologia com experiência em Engenharia de Dados, atuando no desenvolvimento de pipelines, integração, transformação e validação de dados. Trabalho com Python, SQL, BigQuery e Google Cloud, buscando construir soluções confiáveis, escaláveis e orientadas a dados.
+Sou profissional de tecnologia com experiência em Engenharia de Dados, atuando no desenvolvimento de pipelines, integração, transformação e validação de dados. Tenho experiência com Python, SQL, BigQuery e Google Cloud, buscando construir soluções confiáveis, escaláveis e orientadas a dados.
 
 Tenho interesse em Arquitetura de Dados e Inteligência Artificial, especialmente IA generativa, LLMs e agentes inteligentes. Minha formação multidisciplinar em Ciências Biológicas e Tecnologia fortalece minha visão analítica e investigativa na resolução de problemas.
 
