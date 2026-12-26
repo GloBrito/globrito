@@ -19,19 +19,16 @@ Tenho interesse em Arquitetura de Dados e Inteligência Artificial, especialment
 #### 🧰 Tecnologias e ferramentas
 
 **Linguagens e processamento de dados**
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Cloud e Engenharia de Dados**
-
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
 ![Dataform](https://img.shields.io/badge/Dataform-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Cloud Storage](https://img.shields.io/badge/Cloud%20Storage-AECBFA?style=flat-square&logo=googlecloud&logoColor=black)
 
 **Bancos de dados**
-
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -39,7 +36,6 @@ Tenho interesse em Arquitetura de Dados e Inteligência Artificial, especialment
 ![PostGIS](https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Desenvolvimento, DevOps e qualidade**
-
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -80,10 +76,12 @@ Engenharia de Dados · Arquitetura de Dados · Cloud Computing · Modelagem de D
 
 #### 📫 Contato
 
-[![GitHub](https://img.shields.io/badge/GitHub-GloBrito-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GloBrito)
- 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-GLORIA%20BRITO-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gloriafbrito/)
+
+[![Lattes](https://img.shields.io/badge/LATTES-GLORIA%20BRITO-005A9C?style=for-the-badge)](http://lattes.cnpq.br/3059563501642850)
+
+[![GitHub](https://img.shields.io/badge/GITHUB-GLOBRITO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GloBrito)
+
 ---
 
 *Glória Felix de Brito*
-
